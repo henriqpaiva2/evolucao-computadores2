@@ -50,11 +50,6 @@ header nav ul li a {
 }
 
 
-/* ==========================================================
-   AJUSTES EXCLUSIVOS PARA CELULAR (Abaixo de 768px)
-   O código abaixo SÓ FUNCIONA em celulares. 
-   O computador continua exatamente como estava.
-   ========================================================== */
 @media (max-width: 768px) {
   
   main section, .forms {
@@ -232,7 +227,6 @@ img:hover {
     margin: 0 auto;
     border-radius: 6px;
   }
-}
 
 .forms{
   align-items: center;
@@ -288,4 +282,5 @@ footer {
   justify-content: center;
   align-items: center;
   padding: 2rem
+}
 }
