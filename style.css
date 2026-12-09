@@ -1,4 +1,4 @@
-body{
+body{   /* ALINHAMENTO DE TEXTO E FONTE DEFINIDA */
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color:#0b0b0d;
     text-align: center;
@@ -7,13 +7,13 @@ body{
     margin: 0;
 }  
 
-main{
+main{   /* LIMITA A LARGURA MÁXIMA */
   max-width: 820px;
   margin: 0 auto;
   padding: 0 24px;
 }
 
-header {
+header {  /* CENTRALIZAÇAO DO CONTEÚDO */       
   position: relative;
   min-height: 100vh;
   display: flex;
@@ -24,7 +24,7 @@ header {
 }
 
 
-.subtitulo {
+.subtitulo {  /* CONTROLE DE TAMANHO DA FONTE */
   font-size: 0.95rem;
   max-width: 520px;
   margin: 0 auto 24px;
@@ -33,7 +33,7 @@ header {
 }
 
 
-header nav ul {
+header nav ul { /* MENU NA HORIZONTAL */
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -43,14 +43,14 @@ header nav ul {
   margin: 16px 0 0 0;
 }
 
-header nav ul li a {
+header nav ul li a {  
   display: inline-block;
   padding: 6px 10px;
   text-decoration: none;
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 768px) { /* REGRAS PARA TELAS MENORES (CELULARES) */
   
   main section, .forms {
     padding: 24px 16px;
@@ -88,7 +88,7 @@ header nav ul li a {
     border-radius: 4px;
   }
 }
-nav{
+nav{  /* TRANSIÇAO SUAVE DO MENU DE NAVEGAÇAO AO PASSAR O MOUSE */
       transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
@@ -96,7 +96,7 @@ nav:hover{
   transform: scale(1.015);
 }
 
-nav ul {
+nav ul {  /* FONTE MONOESPAÇADA */
     font-family: 'Courier New', Courier, monospace;
     display: flex;
     gap: 2rem;
@@ -104,20 +104,20 @@ nav ul {
     align-items: center;
 }
 
-nav a {
+nav a { /* REMOVE O SUBLINHADO */
     text-decoration: none;
     color:#ffffff;
 }
 
 
 
-section {
+section { /*ESPAÇAMENTO GRANDE ABAIXO DE CADA SEÇÃO */
   margin-bottom: 10rem;
   padding: 4rem;
   border-top: 1px solid var(--cor-borda);
 }
 
-section ul {
+section ul {  
   list-style: none;
   margin: 1.5rem 0;
 }
@@ -142,32 +142,32 @@ li {
 
 img {
   max-width: 100%;
-  height: auto;
+  height: auto; /* MANTÉM PROPORÇAO */
   border-radius: 6px;
   border: 1px solid var(--borda);
   margin: 24px 0;
-  filter: grayscale(0.85) contrast(1.05);
-  transition: filter 0.4s, transform 0.4s;
+  filter: grayscale(0.85) contrast(1.05); /* ADICIONA A COR CINZA COM LEVE CONTRASTE */
+  transition: filter 0.4s, transform 0.4s;  /* TRANSIÇAO SUAVE */
   display: block;
 }
 
-img:hover {
-  filter: grayscale(0);
+img:hover { /* REMOVE O FILTRO CINZA AO PASSAR O MOUSE */
+  filter: grayscale(0); 
   transform: scale(1.015);
 }
 
 .img-secao {
     width: 500px;
-    object-fit: cover;
+    object-fit: cover;  /* RECORTE PROPORCIONAL */
     border-radius: 4px;
     border: 1px solid rgba(255, 255, 255, 0.08);
-    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1); /* TRANSIÇAO SUAVE */
     display: block;
     margin: 24px auto;
 }
 
 .img-secao:hover {
-  transform: scale(1.015);
+  transform: scale(1.015);  /* REMOVE O FILTRO CINZA AO PASSAR O MOUSE */
 }
 
 @media (max-width: 768px) {
@@ -179,7 +179,7 @@ img:hover {
   }
 }
 
-.caixa-curiosidades {
+.caixa-curiosidades { /* ADICIONA UM BLOCO COM FUNDO NO TRECHO DE CURIOSIDADES SOBRE O ENIAC */
   background-color: #141418;
   padding: 3rem;
   border-radius: 3px;
@@ -243,13 +243,14 @@ img:hover {
   text-align: center;
 }
 
-.forms form {
+.forms form { /* organiza os campos do formulário em coluna */
+
   display: flex;
   flex-direction: column;
   gap: 16px; 
 }
 
-.forms button[type="submit"] {
+.forms button[type="submit"] {  /* estiliza o botão de envio do formulário */
   margin-top: 8px;
   padding: 12px;
   background-color: #1f2937;
@@ -264,23 +265,16 @@ img:hover {
 
 .forms input,
 .forms textarea {
-  width: 100%;
-  padding: 12px 16px;
-  border: 1px solid #d1d5db;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  color: #1f2937;
-  background-color: #f9fafb;
-  transition: all 0.2s ease;
+  /* ... propriedades ... */
   box-sizing: border-box;
+}
 
 footer {
-  position: relative;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 2rem
+  text-align: center;
+  padding: 2rem;
 }
+
+/* Garante que o texto não fique justificado pela regra global do seu 'p' */
+footer p {
+  text-align: center;
 }
